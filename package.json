@@ -1,0 +1,11 @@
+{
+  "name": "nano-lb",
+  "version": "1.0.0",
+  "description": "Zero-dependency L7 HTTP reverse-proxy load balancer with round-robin, least-connections, and active health checks",
+  "main": "src/balancer.js",
+  "bin": { "nano-lb": "bin/cli.js" },
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "keywords": ["load-balancer", "reverse-proxy", "round-robin", "least-connections", "health-check", "zero-dependency"],
+  "license": "MIT",
+  "engines": { "node": ">=20.0.0" }
+}
